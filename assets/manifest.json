@@ -1,0 +1,80 @@
+{
+  "version": "0.1.0-p0",
+  "artDirection": {
+    "style": "Dreamy surreal fantasy miniature floating island diorama",
+    "materials": ["mother-of-pearl", "translucent mineral crystal", "ivory sculpted stone", "refined champagne metal", "pastel fantasy flora"],
+    "projection": "3/4 elevated diorama single-piece 2D sprite (512x512 transparent PNG)"
+  },
+  "islands": {
+    "research": {
+      "assetId": "observatory-ref",
+      "label": "星光观测台",
+      "status": "reference",
+      "src": "assets/islands/observatory-ref.png",
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 1.0,
+      "palette": { "primary": "#d8c8f4", "accent": "#8ee6e2", "glow": "#fff4d6" },
+      "notes": "用户提供的参考浮岛原图（已去背并做紫边溢出修复），作为 P0 视觉基准资产。"
+    },
+    "resource": {
+      "assetId": "cloud-spring-placeholder",
+      "label": "云海泉眼",
+      "status": "placeholder",
+      "src": null,
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 0.94,
+      "palette": { "primary": "#b8e9f2", "accent": "#76d4dc", "glow": "#e9fcff" },
+      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：象牙白阶梯泉池 + 悬空灵泉瀑布 + 碧玉矿脉）。"
+    },
+    "tourism": {
+      "assetId": "dream-garden-placeholder",
+      "label": "幻梦花园",
+      "status": "placeholder",
+      "src": null,
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 0.98,
+      "palette": { "primary": "#f2d3e8", "accent": "#c89ee8", "glow": "#fff0f8" },
+      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：花藤拱廊 + 虹彩晶花温室 + 银粉幻想林木）。"
+    },
+    "energy": {
+      "assetId": "crystal-sanctum-placeholder",
+      "label": "晶石圣所",
+      "status": "placeholder",
+      "src": null,
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 1.0,
+      "palette": { "primary": "#c7d4ff", "accent": "#9f87ff", "glow": "#e6e0ff" },
+      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：悬浮多面半透明紫晶塔 + 鎏金聚能环 + 浮石晶簇）。"
+    },
+    "commerce": {
+      "assetId": "cloud-bazaar-placeholder",
+      "label": "云端集市",
+      "status": "placeholder",
+      "src": null,
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 0.98,
+      "palette": { "primary": "#f8e2be", "accent": "#e7b971", "glow": "#fff7e0" },
+      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：珠贝穹顶长廊 + 云帆停泊栈桥 + 鎏金贸易灯柱）。"
+    },
+    "estate": {
+      "assetId": "sky-manor-placeholder",
+      "label": "云上庄园",
+      "status": "placeholder",
+      "src": null,
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 1.06,
+      "palette": { "primary": "#f5ede2", "accent": "#dfc08b", "glow": "#fff8ea" },
+      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：象牙白双层弧形庄园穹顶 + 珍珠母贝露台 + 水晶悬亭）。"
+    },
+    "legendary_crown": {
+      "assetId": "crown-of-sky-placeholder",
+      "label": "天空之冠",
+      "status": "placeholder",
+      "src": null,
+      "anchor": { "x": 0.5, "y": 0.54 },
+      "scale": 1.38,
+      "palette": { "primary": "#fff5dc", "accent": "#f1cd7c", "glow": "#fffbe8" },
+      "notes": "传奇浮岛「天空之冠」远景剪影占位（开局可预览，待 P1 正式超精细单图替换）。"
+    }
+  }
+}
