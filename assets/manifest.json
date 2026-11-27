@@ -1,20 +1,41 @@
 {
-  "version": "0.1.0-p0",
+  "version": "0.2.0-p0.1",
+  "registryPath": "assets/islands/registry.json",
   "artDirection": {
-    "style": "Dreamy surreal fantasy miniature floating island diorama",
+    "style": "Fantasy Miniature Diorama — dreamy surreal collectible floating island",
     "materials": ["mother-of-pearl", "translucent mineral crystal", "ivory sculpted stone", "refined champagne metal", "pastel fantasy flora"],
-    "projection": "3/4 elevated diorama single-piece 2D sprite (512x512 transparent PNG)"
+    "projection": "30-35 degree elevated diorama single-piece 2D transparent PNG (preferred 2048x2048+)"
   },
   "islands": {
     "research": {
-      "assetId": "observatory-ref",
+      "assetId": "starlight-observatory",
       "label": "星光观测台",
       "status": "reference",
       "src": "assets/islands/observatory-ref.png",
       "anchor": { "x": 0.5, "y": 0.56 },
       "scale": 1.0,
       "palette": { "primary": "#d8c8f4", "accent": "#8ee6e2", "glow": "#fff4d6" },
-      "notes": "用户提供的参考浮岛原图（已去背并做紫边溢出修复），作为 P0 视觉基准资产。"
+      "notes": "用户提供的参考浮岛原图（已去背，完整原图归档于 art-source/starlight-observatory/IMG_9795.jpeg）。"
+    },
+    "tourism": {
+      "assetId": "dream-garden",
+      "label": "幻梦花园",
+      "status": "placeholder",
+      "src": "assets/islands/dream-garden/level-1.png",
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 1.0,
+      "palette": { "primary": "#f2d3e8", "accent": "#c89ee8", "glow": "#fff0f8" },
+      "notes": "P0.1 测试岛 1：已接入独立目录 assets/islands/dream-garden/（含 level-1/2/3、meta.json、vfx.json）。"
+    },
+    "commerce": {
+      "assetId": "cloud-bazaar",
+      "label": "云端集市",
+      "status": "placeholder",
+      "src": "assets/islands/cloud-bazaar/level-1.png",
+      "anchor": { "x": 0.5, "y": 0.56 },
+      "scale": 1.0,
+      "palette": { "primary": "#f8e2be", "accent": "#e7b971", "glow": "#fff7e0" },
+      "notes": "P0.1 测试岛 2：已接入独立目录 assets/islands/cloud-bazaar/（含 level-1/2/3、meta.json、vfx.json）。"
     },
     "resource": {
       "assetId": "cloud-spring-placeholder",
@@ -24,17 +45,7 @@
       "anchor": { "x": 0.5, "y": 0.56 },
       "scale": 0.94,
       "palette": { "primary": "#b8e9f2", "accent": "#76d4dc", "glow": "#e9fcff" },
-      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：象牙白阶梯泉池 + 悬空灵泉瀑布 + 碧玉矿脉）。"
-    },
-    "tourism": {
-      "assetId": "dream-garden-placeholder",
-      "label": "幻梦花园",
-      "status": "placeholder",
-      "src": null,
-      "anchor": { "x": 0.5, "y": 0.56 },
-      "scale": 0.98,
-      "palette": { "primary": "#f2d3e8", "accent": "#c89ee8", "glow": "#fff0f8" },
-      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：花藤拱廊 + 虹彩晶花温室 + 银粉幻想林木）。"
+      "notes": "保留 P0 占位（P0.1 暂停扩展，待首批正式美术验证后接入）。"
     },
     "energy": {
       "assetId": "crystal-sanctum-placeholder",
@@ -44,17 +55,7 @@
       "anchor": { "x": 0.5, "y": 0.56 },
       "scale": 1.0,
       "palette": { "primary": "#c7d4ff", "accent": "#9f87ff", "glow": "#e6e0ff" },
-      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：悬浮多面半透明紫晶塔 + 鎏金聚能环 + 浮石晶簇）。"
-    },
-    "commerce": {
-      "assetId": "cloud-bazaar-placeholder",
-      "label": "云端集市",
-      "status": "placeholder",
-      "src": null,
-      "anchor": { "x": 0.5, "y": 0.56 },
-      "scale": 0.98,
-      "palette": { "primary": "#f8e2be", "accent": "#e7b971", "glow": "#fff7e0" },
-      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：珠贝穹顶长廊 + 云帆停泊栈桥 + 鎏金贸易灯柱）。"
+      "notes": "保留 P0 占位（P0.1 暂停扩展，待首批正式美术验证后接入）。"
     },
     "estate": {
       "assetId": "sky-manor-placeholder",
@@ -64,7 +65,7 @@
       "anchor": { "x": 0.5, "y": 0.56 },
       "scale": 1.06,
       "palette": { "primary": "#f5ede2", "accent": "#dfc08b", "glow": "#fff8ea" },
-      "notes": "临时程序化珠母贝微缩占位资产（待正式 2D 单图替换：象牙白双层弧形庄园穹顶 + 珍珠母贝露台 + 水晶悬亭）。"
+      "notes": "保留 P0 占位（P0.1 暂停扩展，待首批正式美术验证后接入）。"
     },
     "legendary_crown": {
       "assetId": "crown-of-sky-placeholder",
@@ -74,7 +75,7 @@
       "anchor": { "x": 0.5, "y": 0.54 },
       "scale": 1.38,
       "palette": { "primary": "#fff5dc", "accent": "#f1cd7c", "glow": "#fffbe8" },
-      "notes": "传奇浮岛「天空之冠」远景剪影占位（开局可预览，待 P1 正式超精细单图替换）。"
+      "notes": "传奇浮岛远景占位（保留 P0 状态）。"
     }
   }
 }

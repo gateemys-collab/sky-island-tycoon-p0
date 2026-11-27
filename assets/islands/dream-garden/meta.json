@@ -1,0 +1,82 @@
+{
+  "id": "dream-garden",
+  "name": "幻梦花园",
+  "englishName": "Dream Garden",
+  "industry": "tourism",
+  "assetVersion": "0.1.0-placeholder",
+  "defaultLevel": 1,
+  "displayTargetPx": 196,
+  "displayScale": 1.0,
+  "anchor": { "x": 0.5, "y": 0.56 },
+  "visualCenterOffset": { "x": 0, "y": -6 },
+  "palette": {
+    "primary": "#f2d3e8",
+    "accent": "#c89ee8",
+    "glow": "#fff0f8"
+  },
+  "allowedEffects": [
+    "float_bob",
+    "under_aura",
+    "ambient_particles",
+    "selection_halo",
+    "upgrade_bloom",
+    "synergy_stream"
+  ],
+  "levels": {
+    "1": {
+      "level": 1,
+      "tierLabel": "初级 · 静谧花屿",
+      "path": "assets/islands/dream-garden/level-1.png",
+      "webpPath": null,
+      "sourceArchivePath": "art-source/dream-garden/",
+      "status": "placeholder",
+      "width": 1024,
+      "height": 1024,
+      "scaleMultiplier": 0.96,
+      "version": "0.1.0",
+      "provenance": {
+        "source": "P0.1 clearly marked transparent PNG placeholder",
+        "generator": "pipeline-placeholder",
+        "updatedAt": "2026-11-27"
+      },
+      "loadState": "idle"
+    },
+    "2": {
+      "level": 2,
+      "tierLabel": "中级 · 虹彩花穹",
+      "path": "assets/islands/dream-garden/level-2.png",
+      "webpPath": null,
+      "sourceArchivePath": "art-source/dream-garden/",
+      "status": "placeholder",
+      "width": 1024,
+      "height": 1024,
+      "scaleMultiplier": 1.02,
+      "version": "0.1.0",
+      "provenance": {
+        "source": "P0.1 clearly marked transparent PNG placeholder",
+        "generator": "pipeline-placeholder",
+        "updatedAt": "2026-11-27"
+      },
+      "loadState": "idle"
+    },
+    "3": {
+      "level": 3,
+      "tierLabel": "高级 · 云境仙园",
+      "path": "assets/islands/dream-garden/level-3.png",
+      "webpPath": null,
+      "sourceArchivePath": "art-source/dream-garden/",
+      "status": "placeholder",
+      "width": 1024,
+      "height": 1024,
+      "scaleMultiplier": 1.08,
+      "version": "0.1.0",
+      "provenance": {
+        "source": "P0.1 clearly marked transparent PNG placeholder",
+        "generator": "pipeline-placeholder",
+        "updatedAt": "2026-11-27"
+      },
+      "loadState": "idle"
+    }
+  },
+  "notes": "P0.1 测试岛 1。只需将 GPT / Nano Banana 生成的正式透明 PNG 覆盖对应 level-1/2/3.png 并更新 status 为 formal 即可整图替换。"
+}

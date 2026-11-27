@@ -1,0 +1,82 @@
+{
+  "id": "starlight-observatory",
+  "name": "星光观测台",
+  "englishName": "Starlight Observatory",
+  "industry": "research",
+  "assetVersion": "1.0.0-reference",
+  "defaultLevel": 1,
+  "displayTargetPx": 196,
+  "displayScale": 1.0,
+  "anchor": { "x": 0.5, "y": 0.56 },
+  "visualCenterOffset": { "x": 0, "y": -6 },
+  "palette": {
+    "primary": "#d8c8f4",
+    "accent": "#8ee6e2",
+    "glow": "#fff4d6"
+  },
+  "allowedEffects": [
+    "float_bob",
+    "under_aura",
+    "ambient_particles",
+    "selection_halo",
+    "upgrade_bloom",
+    "synergy_stream"
+  ],
+  "levels": {
+    "1": {
+      "level": 1,
+      "tierLabel": "风格基准参考图",
+      "path": "assets/islands/observatory-ref.png",
+      "webpPath": null,
+      "sourceArchivePath": "art-source/starlight-observatory/IMG_9795.jpeg",
+      "status": "reference",
+      "width": 512,
+      "height": 512,
+      "scaleMultiplier": 1.0,
+      "version": "1.0.0",
+      "provenance": {
+        "source": "User provided reference diorama IMG_9795.jpeg (chroma-key extracted + despilled)",
+        "generator": "reference-art",
+        "updatedAt": "2026-11-27"
+      },
+      "loadState": "idle"
+    },
+    "2": {
+      "level": 2,
+      "tierLabel": "中级（沿用基准参考图，待后续出图）",
+      "path": "assets/islands/observatory-ref.png",
+      "webpPath": null,
+      "sourceArchivePath": "art-source/starlight-observatory/IMG_9795.jpeg",
+      "status": "reference",
+      "width": 512,
+      "height": 512,
+      "scaleMultiplier": 1.04,
+      "version": "1.0.0",
+      "provenance": {
+        "source": "Shared reference diorama until formal level-2 art arrives",
+        "generator": "reference-art",
+        "updatedAt": "2026-11-27"
+      },
+      "loadState": "idle"
+    },
+    "3": {
+      "level": 3,
+      "tierLabel": "高级（沿用基准参考图，待后续出图）",
+      "path": "assets/islands/observatory-ref.png",
+      "webpPath": null,
+      "sourceArchivePath": "art-source/starlight-observatory/IMG_9795.jpeg",
+      "status": "reference",
+      "width": 512,
+      "height": 512,
+      "scaleMultiplier": 1.08,
+      "version": "1.0.0",
+      "provenance": {
+        "source": "Shared reference diorama until formal level-3 art arrives",
+        "generator": "reference-art",
+        "updatedAt": "2026-11-27"
+      },
+      "loadState": "idle"
+    }
+  },
+  "notes": "项目既有梦幻浮岛风格基准参考图（原图已归档于 art-source/starlight-observatory/IMG_9795.jpeg，保留未破坏）。"
+}

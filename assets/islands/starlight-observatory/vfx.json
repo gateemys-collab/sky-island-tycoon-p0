@@ -1,0 +1,28 @@
+{
+  "islandId": "starlight-observatory",
+  "floatBob": {
+    "amplitudePx": 6.4,
+    "speed": 1.02
+  },
+  "underAura": {
+    "color": "#7fb3f5",
+    "alpha": 0.16,
+    "radiusX": 84,
+    "radiusY": 42
+  },
+  "ambientParticles": {
+    "enabled": true,
+    "style": "star_mote",
+    "colors": ["#d8c8f4", "#8ee6e2", "#fff4d6"],
+    "countByLevel": { "1": 5, "2": 7, "3": 10 },
+    "driftRadiusX": 78,
+    "driftHeight": 86,
+    "riseSpeed": 13
+  },
+  "upgradeTransition": {
+    "crossfadeSec": 0.42,
+    "ringColor": "#b490ff",
+    "sparkleColor": "#e6dcff",
+    "sparkleCount": 16
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "islandId": "dream-garden",
+  "floatBob": {
+    "amplitudePx": 6.2,
+    "speed": 1.08
+  },
+  "underAura": {
+    "color": "#d98fd6",
+    "alpha": 0.16,
+    "radiusX": 84,
+    "radiusY": 42
+  },
+  "ambientParticles": {
+    "enabled": true,
+    "style": "petal_mote",
+    "colors": ["#ffd8f2", "#e2c8ff", "#ffffff"],
+    "countByLevel": { "1": 4, "2": 7, "3": 10 },
+    "driftRadiusX": 78,
+    "driftHeight": 82,
+    "riseSpeed": 12
+  },
+  "upgradeTransition": {
+    "crossfadeSec": 0.42,
+    "ringColor": "#e7b2f5",
+    "sparkleColor": "#ffe6fb",
+    "sparkleCount": 16
+  }
+}

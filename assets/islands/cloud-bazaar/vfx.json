@@ -1,0 +1,28 @@
+{
+  "islandId": "cloud-bazaar",
+  "floatBob": {
+    "amplitudePx": 5.6,
+    "speed": 0.96
+  },
+  "underAura": {
+    "color": "#e7b56b",
+    "alpha": 0.16,
+    "radiusX": 84,
+    "radiusY": 42
+  },
+  "ambientParticles": {
+    "enabled": true,
+    "style": "lantern_spark",
+    "colors": ["#ffefc2", "#f6cf7c", "#ffffff"],
+    "countByLevel": { "1": 4, "2": 7, "3": 10 },
+    "driftRadiusX": 80,
+    "driftHeight": 78,
+    "riseSpeed": 15
+  },
+  "upgradeTransition": {
+    "crossfadeSec": 0.42,
+    "ringColor": "#f0c975",
+    "sparkleColor": "#fff1c2",
+    "sparkleCount": 16
+  }
+}

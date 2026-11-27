@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "0.2.0-p0.1",
+  "artDirection": {
+    "style": "Fantasy Miniature Diorama",
+    "quality": "Dreamy, surreal, collectible miniature art quality",
+    "materials": ["mother-of-pearl", "ivory sculpted stone", "translucent mineral crystal", "refined champagne metal", "pastel fantasy flora"],
+    "lighting": "Soft upper-left celestial key light with cool lavender-blue rim bounce",
+    "cameraAngle": "30-35 degree elevated isometric-diorama perspective",
+    "sourceSpec": {
+      "preferredResolutionPx": 2048,
+      "minResolutionPx": 1024,
+      "background": "True Alpha transparent PNG (AI-drawn checkerboard strictly rejected)",
+      "safeMarginRatio": 0.08
+    }
+  },
+  "unifiedDisplayTargetPx": 196,
+  "industryDefaultAssetId": {
+    "tourism": "dream-garden",
+    "commerce": "cloud-bazaar",
+    "research": "starlight-observatory"
+  },
+  "islands": [
+    {
+      "id": "dream-garden",
+      "name": "幻梦花园",
+      "industry": "tourism",
+      "metaPath": "assets/islands/dream-garden/meta.json",
+      "vfxPath": "assets/islands/dream-garden/vfx.json"
+    },
+    {
+      "id": "cloud-bazaar",
+      "name": "云端集市",
+      "industry": "commerce",
+      "metaPath": "assets/islands/cloud-bazaar/meta.json",
+      "vfxPath": "assets/islands/cloud-bazaar/vfx.json"
+    },
+    {
+      "id": "starlight-observatory",
+      "name": "星光观测台",
+      "industry": "research",
+      "metaPath": "assets/islands/starlight-observatory/meta.json",
+      "vfxPath": "assets/islands/starlight-observatory/vfx.json"
+    }
+  ]
+}
